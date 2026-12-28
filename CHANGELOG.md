@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 — 2026-12-28
+
+- Plex Media Server 1.43.5.11079-b3b13e506 → 1.43.6.11212-fa660d0cd (automatic upstream update).
+
 ## 1.1.1 — 2026-11-09
 
 - Plex Media Server 1.43.4.10903-e5521bd8c → 1.43.5.11079-b3b13e506 (automatic upstream update).
